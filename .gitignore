@@ -11,7 +11,8 @@ __pycache__/
 data/
 logs/
 .vscode/
+# .vscode/
 # dbt
-business_warehouse/target/
-business_warehouse/dbt_packages/
-business_warehouse/logs/
+medical_warehouse/target/
+medical_warehouse/dbt_packages/
+medical_warehouse/logs/

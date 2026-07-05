@@ -6,7 +6,6 @@ from src.config import (
     SESSION_NAME
 )
 
-
 def create_client():
 
     if not API_ID or not API_HASH:
