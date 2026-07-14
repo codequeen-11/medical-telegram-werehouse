@@ -1,0 +1,42 @@
+version: 2
+
+models:
+
+  - name: stg_telegram_messages
+    description: "Cleaned Telegram messages."
+
+    columns:
+
+      - name: message_id
+        description: "Telegram message identifier."
+        tests:
+          - unique
+          - not_null
+
+      - name: channel_name
+        description: "Telegram channel."
+        tests:
+          - not_null
+
+      - name: message_date
+        description: "Date the message was posted."
+        tests:
+          - not_null
+      
+      - name: message_text
+        description: "Cleaned message text."
+
+      - name: view_count
+        description: "Number of views."
+
+      - name: forward_count
+        description: "Number of forwards."
+
+      - name: has_media
+        description: "Whether the message contains media."
+
+      - name: has_image
+        description: "Whether an image was downloaded."
+
+      - name: message_length
+        description: "Length of the message."
