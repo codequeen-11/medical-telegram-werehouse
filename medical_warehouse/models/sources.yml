@@ -8,3 +8,5 @@ sources:
     tables:
       - name: telegram_messages
         description: "Raw Telegram messages loaded from the data lake."
+      - name: image_detections
+        description: "Raw image detections loaded from the data lake."  
