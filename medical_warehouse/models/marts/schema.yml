@@ -59,3 +59,41 @@ models:
           - relationships:
               to: ref('dim_dates')
               field: date_key
+ 
+  - name: fct_image_detections
+    description: >
+      Fact table containing YOLOv8 object detection results
+      for Telegram images.
+
+    columns:
+
+      - name: message_id
+        description: Telegram message identifier.
+        tests:
+          - unique
+          - not_null
+
+      - name: channel_key
+        description: Foreign key to dim_channels.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_channels')
+              field: channel_key
+
+      - name: date_key
+        description: Foreign key to dim_dates.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_dates')
+              field: date_key
+
+      - name: detected_class
+        description: Objects detected by YOLOv8.
+
+      - name: confidence_score
+        description: Highest confidence score for the detected objects.
+
+      - name: image_category
+        description: Business-friendly image category.        
