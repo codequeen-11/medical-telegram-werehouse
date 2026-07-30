@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 from sqlalchemy import text
 
-from database import get_engine
+from db.database import get_engine
 
 
 CSV_FILE = Path("data/processed/yolo_detections.csv")
