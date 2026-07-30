@@ -18,3 +18,6 @@ medical_warehouse/dbt_packages/
 medical_warehouse/logs/
 # 
 yolov8n.pt
+
+# Temporary files /dagster
+.tmp_*/

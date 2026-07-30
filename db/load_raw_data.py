@@ -7,7 +7,8 @@ from pathlib import Path
 
 from sqlalchemy import text
 
-from database import get_engine
+# from database import get_engine
+from db.database import get_engine, initialize_database
 
 
 # Directory containing scraped JSON files
